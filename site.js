@@ -11,7 +11,7 @@
 */
 const SITE = {
   "name": "SAZYODEN <b>PROFILE</b>",
-  "credit": "ILLUSTRATION & CODE — @sazyou_dnrk",
+  "credit": "ILLUSTRATION & CODE — @sazyou_dnrk + claude",
   "character": {
     "idle": [
       "assets/char/idle_1.png",
@@ -120,6 +120,12 @@ const SITE = {
       "label": "PATTERN LAB",
       "note": "背景用の幾何学パターン生成",
       "url": "https://sazyoudnrk.github.io/pattern-lab.html",
+      "thumb": ""
+    },
+    {
+      "label": "お絵かき掲示板",
+      "note": "砂上電力が管理してる簡易掲示板",
+      "url": "https://sazyoudnrk.github.io/home-page/#oekaki",
       "thumb": ""
     }
   ],

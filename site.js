@@ -501,8 +501,7 @@ const SITE = {
         },
         {
           "label": "skeb へ",
-          "url": "https://skeb.jp/@sazyou_dnrk",
-          "sub": true
+          "url": "https://skeb.jp/@sazyou_dnrk"
         }
       ]
     }

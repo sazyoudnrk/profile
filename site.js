@@ -38,8 +38,8 @@ const SITE = {
       "art": "assets/icon/homepage.png",
       "caption": false,
       "action": {
-        "type": "scene",
-        "scene": "home"
+        "type": "link",
+        "url": "https://sazyoudnrk.github.io/home-page/#home"
       }
     },
     {
@@ -48,8 +48,8 @@ const SITE = {
       "art": "assets/icon/skeb.png",
       "caption": false,
       "action": {
-        "type": "scene",
-        "scene": "skeb"
+        "type": "link",
+        "url": "https://skeb.jp/@sazyou_dnrk"
       }
     },
     {
@@ -58,8 +58,8 @@ const SITE = {
       "art": "assets/icon/youtube.png",
       "caption": false,
       "action": {
-        "type": "scene",
-        "scene": "youtube"
+        "type": "link",
+        "url": "https://www.youtube.com/channel/UC98V2ow4DnlU5SzxHodJ2Bw"
       }
     },
     {
@@ -78,8 +78,8 @@ const SITE = {
       "art": "assets/icon/booth.PNG",
       "caption": false,
       "action": {
-        "type": "scene",
-        "scene": "booth"
+        "type": "link",
+        "url": "https://sazyoudenryoku.booth.pm/"
       }
     },
     {
@@ -98,8 +98,8 @@ const SITE = {
       "art": "assets/icon/marshmallow.PNG",
       "caption": false,
       "action": {
-        "type": "scene",
-        "scene": "marshmallow"
+        "type": "link",
+        "url": "https://marshmallow-qa.com/sazyou_dnrk"
       }
     }
   ],
@@ -400,52 +400,6 @@ const SITE = {
         }
       ]
     },
-    "home": {
-      "name": "でんでん",
-      "text": "キャラ詳細はここに書いてあるよ",
-      "choices": [
-        {
-          "label": "ホームページへ",
-          "url": "https://sazyoudnrk.github.io/home-page/#home"
-        }
-      ]
-    },
-    "skeb": {
-      "name": "でんでん",
-      "text": "リクエストしてくれるの？デジタルのskebとアナログのskebがあるよ！",
-      "choices": [
-        {
-          "label": "skeb.com へ（デジタル）",
-          "url": "https://skeb.jp/@sazyou_dnrk"
-        },
-        {
-          "label": "skeb.com へ（アナログ）",
-          "url": "https://skeb.jp/@kazyou_dnrk",
-          "sub": true,
-          "badge": "リクエスト停止中"
-        }
-      ]
-    },
-    "youtube": {
-      "name": "でんでん",
-      "text": "音楽とか3DCGもつくるよ！あんま更新してないけどね",
-      "choices": [
-        {
-          "label": "YouTube へ",
-          "url": "https://www.youtube.com/channel/UC98V2ow4DnlU5SzxHodJ2Bw"
-        }
-      ]
-    },
-    "booth": {
-      "name": "でんでん",
-      "text": "コミティアで出した本とか原画置いてるよ！発送は遅いかも",
-      "choices": [
-        {
-          "label": "BOOTH へ",
-          "url": "https://sazyoudenryoku.booth.pm/"
-        }
-      ]
-    },
     "questions": {
       "name": "でんでん",
       "text": "なにが聞きたい？",
@@ -528,16 +482,6 @@ const SITE = {
         {
           "label": "ほかの質問",
           "scene": "questions"
-        }
-      ]
-    },
-    "marshmallow": {
-      "name": "でんでん",
-      "text": "活動に関するご要望、感想お待ちしてます！些細なことでも何か送ってくれたら嬉しい。\n返信することは少ないかも。自分へのメッセージを自分の中で大事にしたいから……\nでも、返信を促すようコメント添えてくれれば必ず返すからね！",
-      "choices": [
-        {
-          "label": "マシュマロを送る",
-          "url": "https://marshmallow-qa.com/sazyou_dnrk"
         }
       ]
     },

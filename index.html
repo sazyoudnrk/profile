@@ -655,7 +655,8 @@ const SITE = {
     ]
   },
 
-  /* イベント参加予定。日付を過ぎたものは自動で「過去の参加イベント」へ移動します */
+  /* イベント参加予定。日付を過ぎたものは自動で「過去の参加イベント」へ移動します
+     ※実際の表示はホームページの site-data.json（管理ページで編集）が優先。ここは読めなかった時の予備 */
   events: [
     { date:"2026-12-13", title:"COMITIA158", venue:"東京ビッグサイト 東1・2・3・7・8ホール", space:"", note:"" },
     { date:"2027-03-14", title:"COMITIA159", venue:"東京ビッグサイト 西1・2・3・4ホール", space:"", note:"" }
@@ -1368,9 +1369,20 @@ function renderEvents(){
   else eventPast.appendChild(emptyItem("まだないよ。"));
 }
 
+/* イベントはホームページの site-data.json（管理ページで編集）を優先して使う。読めなければ SITE.events のまま */
+let eventsLoaded = null;
+function loadEvents(){
+  if(!eventsLoaded) eventsLoaded = fetch("/home-page/site-data.json", {cache:"no-cache"})
+    .then(r => { if(!r.ok) throw 0; return r.json(); })
+    .then(d => { if(Array.isArray(d.EVENTS)) SITE.events = d.EVENTS; })
+    .catch(()=>{});
+  return eventsLoaded;
+}
+loadEvents();
 $("#eventBtn").addEventListener("click", ()=>{
   renderEvents();
   eventModal.hidden = false;
+  loadEvents().then(renderEvents);
 });
 $("#eventClose").addEventListener("click", ()=>{ eventModal.hidden = true; });
 eventModal.addEventListener("click", e=>{ if(e.target === eventModal) eventModal.hidden = true; });

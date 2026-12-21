@@ -190,16 +190,93 @@ const SITE = {
   },
   "events": [
     {
+      "date": "2027-03-14",
+      "title": "COMITIA159",
+      "venue": "東京ビッグサイト 西1・2・3・4ホール",
+      "space": "落選の可能性あり",
+      "note": ""
+    },
+    {
       "date": "2026-12-13",
       "title": "COMITIA158",
-      "venue": "東京ビッグサイト 東1・2・3・7・8ホール",
+      "venue": "東京ビッグサイト 東7ホール",
+      "space": "え59b",
+      "note": ""
+    },
+    {
+      "date": "2026-06-07",
+      "title": "COMITIA156",
+      "venue": "",
       "space": "",
       "note": ""
     },
     {
-      "date": "2027-03-14",
-      "title": "COMITIA159",
-      "venue": "東京ビッグサイト 西1・2・3・4ホール",
+      "date": "2026-04-05",
+      "title": "みんなのステッカーフェス2026 in spring（みんなのステッカー屋さん）",
+      "venue": "",
+      "space": "",
+      "note": ""
+    },
+    {
+      "date": "2026-01-25",
+      "title": "関西コミティア75",
+      "venue": "",
+      "space": "",
+      "note": ""
+    },
+    {
+      "date": "2025-09-07",
+      "title": "COMITIA153",
+      "venue": "",
+      "space": "",
+      "note": ""
+    },
+    {
+      "date": "2024-11-17",
+      "title": "COMITIA150",
+      "venue": "",
+      "space": "",
+      "note": ""
+    },
+    {
+      "date": "2024-08-18",
+      "title": "COMITIA149",
+      "venue": "",
+      "space": "",
+      "note": ""
+    },
+    {
+      "date": "2023-12-03",
+      "title": "COMITIA146",
+      "venue": "",
+      "space": "",
+      "note": ""
+    },
+    {
+      "date": "2023-05-05",
+      "title": "COMITIA144",
+      "venue": "",
+      "space": "",
+      "note": ""
+    },
+    {
+      "date": "2023-02-19",
+      "title": "COMITIA143",
+      "venue": "",
+      "space": "",
+      "note": ""
+    },
+    {
+      "date": "2022-02-20",
+      "title": "COMITIA139",
+      "venue": "",
+      "space": "",
+      "note": ""
+    },
+    {
+      "date": "2020-02-09",
+      "title": "COMITIA131（爆発うどん名義・初参加）",
+      "venue": "",
       "space": "",
       "note": ""
     }
@@ -210,12 +287,12 @@ const SITE = {
       "items": [
         {
           "label": "skeb（デジタル）",
-          "note": "すげーがんばってかきます",
+          "note": "頑張って描く　時間はかかる……",
           "url": "https://skeb.jp/@sazyou_dnrk"
         },
         {
           "label": "skeb（アナログ）",
-          "note": "すげーがんばってかきます",
+          "note": "頑張って描く",
           "url": "https://skeb.jp/@kazyou_dnrk",
           "badge": "停止中"
         }
@@ -285,14 +362,19 @@ const SITE = {
       "category": "その他",
       "items": [
         {
-          "label": "マシュマロ",
+          "label": "wavebox",
           "note": "ご要望・感想はこちら",
-          "url": "https://marshmallow-qa.com/sazyou_dnrk"
+          "url": "https://wavebox.me/wave/ehrikutq9wnag8l1/"
         },
         {
           "label": "note",
           "note": "文具と画材と備忘録",
           "url": "https://note.com/sazyou_dnrk"
+        },
+        {
+          "label": "マシュマロ",
+          "note": "メインはwaveboxに移行",
+          "url": "https://marshmallow-qa.com/sazyou_dnrk"
         }
       ]
     }
@@ -300,7 +382,7 @@ const SITE = {
   "scenes": {
     "aboutMe": {
       "name": "でんでん",
-      "text": "私のことがしりたいの？",
+      "text": "何か知りたい？",
       "choices": [
         {
           "label": "質問する",
@@ -310,12 +392,17 @@ const SITE = {
           "label": "他のキャラクターを見る",
           "url": "https://sazyoudnrk.github.io/home-page/#character",
           "sub": true
+        },
+        {
+          "label": "お絵描きしたい",
+          "scene": "",
+          "url": "https://sazyoudnrk.github.io/home-page/#oekaki"
         }
       ]
     },
     "home": {
       "name": "でんでん",
-      "text": "キャラ詳細とかかいてあるのはこっち！",
+      "text": "キャラ詳細はここに書いてあるよ",
       "choices": [
         {
           "label": "ホームページへ",

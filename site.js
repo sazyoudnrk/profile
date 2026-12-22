@@ -206,7 +206,7 @@ const SITE = {
       "date": "2027-01-17",
       "title": "創作百貨展",
       "venue": "大田区産業プラザPiO 大展示場",
-      "space": "",
+      "space": "参加確定",
       "note": ""
     },
     {
